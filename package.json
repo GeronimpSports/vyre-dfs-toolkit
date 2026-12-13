@@ -1,0 +1,35 @@
+{
+  "name": "vyre-dfs-toolkit",
+  "version": "0.1.0",
+  "description": "Check NBA Classic rosters, calculate fantasy points and exchange lineup CSVs offline.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "vyre-dfs": "./bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "demo": "node bin/cli.js check dk examples/dk-salaries.csv examples/dk-lineups.csv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeronimpSports/vyre-dfs-toolkit.git"
+  },
+  "keywords": [
+    "nba",
+    "dfs",
+    "fantasy-basketball",
+    "draftkings",
+    "fanduel",
+    "csv"
+  ]
+}
