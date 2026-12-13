@@ -105,4 +105,20 @@ Scoring references include [DraftKings NBA Classic](https://external.draftkings.
 
 Run `node --test --test-concurrency=1` to check scoring, CSV handling, roster restrictions and slot matching. See [Contributing](CONTRIBUTING.md) for ways to help. If you use this in another project, a public example or a small reproducible issue helps guide future releases.
 
+## Project history
+
+The DFS work behind this toolkit began in June 2026, before the VYRE name. The standalone library [first shipped as open source on December 13, 2026](https://github.com/GeronimpSports/vyre-dfs-toolkit/commit/4615c60707d328bdbf45ee3f453d9afeaf98c0a4).
+
+| Date | Milestone |
+| --- | --- |
+| June 18, 2026 | The original NBA DFS workflow required all eight DraftKings Classic positions to be filled legally before scoring a lineup. |
+| August 2026 | Early VYREDFS prototypes added a lineup builder, fixed its behavior and tested CSV exports against a historical slate. |
+| November 18, 2026 | Work on the VYREDFS site covered multi-position eligibility for DraftKings flex slots and parsing CSV files with extra columns. |
+| December 8, 2026 | VYREDFS replayed archived DraftKings and FanDuel slates to check salaries, position eligibility, roster composition and duplicate lineups. |
+| December 13, 2026 | The standalone toolkit launched under the MIT license with a command-line interface, fictional examples and 25 passing tests. |
+
+### Compatibility with earlier exports
+
+On December 13, we used version 0.1.0 to read, write and reread three archived VYREDFS lineup files. All 150 DraftKings rows from November 27 and 500 FanDuel rows from December 1 retained the same player IDs in the same slots, including both FanDuel utility columns. This check measured CSV compatibility only. The archive dates refer to the source files.
+
 An independent project from [VYRE DFS](https://vyredfs.com). No affiliation with DraftKings, FanDuel or the NBA. [MIT license](LICENSE).
